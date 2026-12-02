@@ -8,7 +8,19 @@
 
 三段动图都取自安装包里的原始动作图，浅色底方便看清白色轮廓。安装后的宠物使用透明背景。这里的循环用于展示动作，实际大小、出现时机和播放节奏由客户端控制。
 
-## 安装到桌面端
+## 复制给智能体，让它帮你安装
+
+在准备使用宠物的那台电脑上，打开能联网、能读写本机文件的智能体（例如 Codex 桌面端）。把下面这句话连同链接一起复制，发给它即可。
+
+```text
+帮我把 https://github.com/zhizhile/cinnamoroll-codex-pet 里的玉桂狗安装到这台电脑的 Codex 宠物目录。请按 README 完成安装，检查宠物配置和动作图都已就位，再告诉我怎么让它显示在桌面上。
+```
+
+智能体只需下载仓库中 `cinnamoroll/` 里的 `pet.json` 和 `spritesheet.webp`，将它们放在本机宠物目录的 `cinnamoroll/` 子文件夹里。默认宠物目录在 Windows 上是 `%USERPROFILE%\.codex\pets`，在 macOS 上是 `~/.codex/pets`。如果已有同名宠物，内容相同即可跳过，内容不同请先备份。安装后，核对 `pet.json` 中的 `spritesheetPath` 指向同目录的动作图。
+
+收到安装完成的回复后，打开 Codex 的宠物设置，点 **刷新（Refresh）→ 选择宠物（Pick a pet）→ Cinnamoroll**。
+
+## 手动安装到桌面端
 
 适用于设置里有宠物选择器、支持读取本机自定义宠物的 Codex 桌面客户端。
 
